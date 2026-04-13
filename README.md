@@ -35,4 +35,5 @@ Please take a quick look at the [contribution guidelines](/CONTRIBUTING.md) firs
     - [TVOSToast](https://github.com/movielala/TVOSToast)
     - [TvLightSegments](https://github.com/macabeus/TvLightSegments)
     - [FocusGuideHelper](https://github.com/macabeus/FocusGuideHelper)
+    - [Swift-FocusEngine-Agent-Skill](https://github.com/mhaviv/Swift-FocusEngine-Agent-Skill) - AI agent skill with 29 anti-patterns for tvOS focus management in SwiftUI and UIKit
     
