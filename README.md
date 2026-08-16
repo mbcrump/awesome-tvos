@@ -15,6 +15,7 @@ Please take a quick look at the [contribution guidelines](/CONTRIBUTING.md) firs
     - [Integrating 3rd Party Controls by Telerik into tvOS](https://github.com/telerik/ios-sdk/tree/master/TestTV)
     - [Class-dump of tvOS headers from Xcode 7.1 beta 1](https://github.com/neonichu/tvOS-headers)
     - [An open tvOS app for free and public available classic films](https://github.com/sarn/ARNClassicFilms)
+    - [RAYN Weather — native SwiftUI weather, radar, and astronomy for Apple TV](https://github.com/qh-work/RAYN)
   
 - [Official Learning Resources](#resources)
     - [tvOS Developer Library](https://developer.apple.com/library/prerelease/tvos/navigation/)
